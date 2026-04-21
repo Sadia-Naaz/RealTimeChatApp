@@ -1,0 +1,23 @@
+{
+  "name": "realtimechatapp",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Sadia-Naaz/RealTimeChatApp#readme",
+  "bugs": {
+    "url": "https://github.com/Sadia-Naaz/RealTimeChatApp/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sadia-Naaz/RealTimeChatApp.git"
+  },
+  "license": "ISC",
+  "author": "Sadia Naaz",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "ws": "^8.20.0"
+  }
+}
